@@ -1,32 +1,177 @@
 [
   {
-    "_instructions": "Organize your skills into categories. Each category has a name, icon, and list of skills.",
-    "_iconHelp": "Use Font Awesome icons (https://fontawesome.com/icons). Format: 'fas fa-icon-name' or 'fab fa-brand-name'",
-    "category": "Category Name (e.g., Programming Languages)",
+    "category": "Programming & Backend",
     "icon": "fas fa-code",
     "skills": [
-      "Skill 1",
-      "Skill 2",
-      "Skill 3",
-      "Add as many as needed"
+      "Python (Expert)",
+      "FastAPI",
+      "Flask",
+      "SQL",
+      "PySpark",
+      "Java Spring Boot"
     ]
   },
   {
-    "category": "Frameworks & Tools",
-    "icon": "fas fa-toolbox",
+    "category": "LLMs & AI Integration",
+    "icon": "fas fa-brain",
     "skills": [
-      "Framework 1",
-      "Framework 2",
-      "Tool 1"
+      "LangChain",
+      "LangGraph",
+      "RAG Pipelines",
+      "Prompt Engineering",
+      "OpenAI APIs",
+      "LLaMA",
+      "Vertex AI",
+      "Hugging Face Transformers",
+      "LLM Fine-Tuning"
     ]
   },
   {
-    "category": "Soft Skills",
-    "icon": "fas fa-users",
+    "category": "Machine Learning & Data Science",
+    "icon": "fas fa-robot",
     "skills": [
-      "Leadership",
-      "Communication",
-      "Problem Solving"
+      "TensorFlow",
+      "PyTorch",
+      "scikit-learn",
+      "XGBoost",
+      "LightGBM",
+      "Prophet",
+      "NLP",
+      "OCR",
+      "Sentiment Analysis",
+      "Time Series Forecasting"
+    ]
+  },
+  {
+    "category": "Vector Databases & Search",
+    "icon": "fas fa-database",
+    "skills": [
+      "FAISS",
+      "Pinecone",
+      "Weaviate",
+      "Vector Search"
+    ]
+  },
+  {
+    "category": "Agent Frameworks",
+    "icon": "fas fa-project-diagram",
+    "skills": [
+      "AutoGPT",
+      "ReAct",
+      "CrewAI",
+      "Agentic AI Flows"
+    ]
+  },
+  {
+    "category": "Data Engineering & Pipelines",
+    "icon": "fas fa-stream",
+    "skills": [
+      "Airflow",
+      "Composer",
+      "Dataflow",
+      "Kafka",
+      "dbt",
+      "Informatica",
+      "ETL/ELT",
+      "Batch & Streaming"
+    ]
+  },
+  {
+    "category": "Cloud Platforms - GCP",
+    "icon": "fab fa-google",
+    "skills": [
+      "BigQuery",
+      "Cloud Run",
+      "Cloud Functions",
+      "Pub/Sub",
+      "Composer",
+      "Dataflow",
+      "Dataproc",
+      "Cloud Scheduler",
+      "GCS",
+      "GKE",
+      "Cloud SQL",
+      "Vertex AI",
+      "Google Vision"
+    ]
+  },
+  {
+    "category": "Cloud Platforms - AWS & Azure",
+    "icon": "fas fa-cloud",
+    "skills": [
+      "AWS S3",
+      "Glue",
+      "SageMaker",
+      "EMR",
+      "Azure Data Factory",
+      "Blob Storage",
+      "Snowflake"
+    ]
+  },
+  {
+    "category": "DevOps & CI/CD",
+    "icon": "fas fa-infinity",
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "GitHub Actions",
+      "Jenkins",
+      "Cloud Build",
+      "UNIX/Linux Scripting"
+    ]
+  },
+  {
+    "category": "Databases",
+    "icon": "fas fa-server",
+    "skills": [
+      "PostgreSQL",
+      "MongoDB",
+      "Cassandra",
+      "SQL Server",
+      "BigQuery"
+    ]
+  },
+  {
+    "category": "Conversational AI",
+    "icon": "fas fa-comments",
+    "skills": [
+      "Google Dialogflow",
+      "Chatbot Development",
+      "Intent Training",
+      "Multilingual NLP"
+    ]
+  },
+  {
+    "category": "Visualization & Reporting",
+    "icon": "fas fa-chart-bar",
+    "skills": [
+      "Tableau",
+      "Power BI",
+      "Looker Studio",
+      "Dashboard Design"
+    ]
+  },
+  {
+    "category": "Security & Compliance",
+    "icon": "fas fa-shield-alt",
+    "skills": [
+      "Authentication",
+      "Authorization",
+      "Data Governance",
+      "PII/PHI/HIPAA Awareness"
+    ]
+  },
+  {
+    "category": "Methodologies & Tools",
+    "icon": "fas fa-tasks",
+    "skills": [
+      "Agile",
+      "Scrum",
+      "Jira",
+      "RESTful API Development",
+      "A/B Testing",
+      "Statistical Analysis"
     ]
   }
 ]

@@ -1,21 +1,20 @@
 {
-  "_instructions": "This file contains basic profile information. Update all fields with your information.",
   "profile": {
-    "name": "Your Full Name",
-    "title": "Your Professional Title",
-    "bio": "Brief professional bio (1-2 sentences)"
+    "name": "Ramu Gantala",
+    "title": "AI/ML Engineer & Data Scientist",
+    "bio": "8+ years of experience in Data Engineering and AI-driven system design, specializing in building scalable data pipelines, AI agents, and NLP workflows with proven expertise in LLMs and enterprise systems."
   },
   "contact": {
-    "email": "your.email@example.com",
-    "phone": "+1 (XXX) XXX-XXXX",
-    "githubUsername": "your-github-username",
-    "linkedin": "https://linkedin.com/in/your-linkedin",
-    "location": "City, State/Country"
+    "email": "ramugantala98@gmail.com",
+    "phone": "+1 (314) 393-9895",
+    "githubUsername": "ramugantala98",
+    "linkedin": "https://linkedin.com/in/ramugantala98",
+    "location": "United States"
   },
   "siteConfig": {
     "domain": "",
-    "title": "Your Name | Professional Portfolio",
-    "description": "Portfolio description for SEO",
-    "repositoryName": "your-github-username.github.io"
+    "title": "Ramu Gantala | AI/ML Engineer & Data Scientist",
+    "description": "Professional portfolio of Ramu Gantala, AI/ML Engineer specializing in LLMs, RAG pipelines, and scalable data systems",
+    "repositoryName": "ramugantala98.github.io"
   }
 }
