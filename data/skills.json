@@ -1,177 +1,78 @@
 [
   {
-    "category": "Programming & Backend",
-    "icon": "fas fa-code",
-    "skills": [
-      "Python (Expert)",
-      "FastAPI",
-      "Flask",
-      "SQL",
-      "PySpark",
-      "Java Spring Boot"
-    ]
-  },
-  {
-    "category": "LLMs & AI Integration",
+    "category": "AI/ML & LLMs",
     "icon": "fas fa-brain",
     "skills": [
-      "LangChain",
-      "LangGraph",
-      "RAG Pipelines",
-      "Prompt Engineering",
-      "OpenAI APIs",
+      "GPT-4",
       "LLaMA",
-      "Vertex AI",
-      "Hugging Face Transformers",
-      "LLM Fine-Tuning"
+      "Claude",
+      "Hugging Face",
+      "LangChain",
+      "RAG",
+      "Vector Databases",
+      "Prompt Engineering"
     ]
   },
   {
-    "category": "Machine Learning & Data Science",
+    "category": "AI Agents & Frameworks",
     "icon": "fas fa-robot",
     "skills": [
-      "TensorFlow",
-      "PyTorch",
-      "scikit-learn",
-      "XGBoost",
-      "LightGBM",
-      "Prophet",
-      "NLP",
-      "OCR",
-      "Sentiment Analysis",
-      "Time Series Forecasting"
-    ]
-  },
-  {
-    "category": "Vector Databases & Search",
-    "icon": "fas fa-database",
-    "skills": [
-      "FAISS",
-      "Pinecone",
-      "Weaviate",
-      "Vector Search"
-    ]
-  },
-  {
-    "category": "Agent Frameworks",
-    "icon": "fas fa-project-diagram",
-    "skills": [
-      "AutoGPT",
       "ReAct",
       "CrewAI",
-      "Agentic AI Flows"
+      "AutoGPT",
+      "Agent Workflows",
+      "Tool Integration",
+      "Multi-Agent Systems"
     ]
   },
   {
-    "category": "Data Engineering & Pipelines",
-    "icon": "fas fa-stream",
+    "category": "Programming Languages",
+    "icon": "fas fa-code",
     "skills": [
+      "Python",
+      "SQL",
+      "JavaScript",
+      "Java",
+      "Scala"
+    ]
+  },
+  {
+    "category": "Data Engineering",
+    "icon": "fas fa-database",
+    "skills": [
+      "Apache Spark",
       "Airflow",
-      "Composer",
-      "Dataflow",
       "Kafka",
-      "dbt",
-      "Informatica",
-      "ETL/ELT",
-      "Batch & Streaming"
-    ]
-  },
-  {
-    "category": "Cloud Platforms - GCP",
-    "icon": "fab fa-google",
-    "skills": [
-      "BigQuery",
-      "Cloud Run",
-      "Cloud Functions",
-      "Pub/Sub",
-      "Composer",
-      "Dataflow",
-      "Dataproc",
-      "Cloud Scheduler",
-      "GCS",
-      "GKE",
-      "Cloud SQL",
-      "Vertex AI",
-      "Google Vision"
-    ]
-  },
-  {
-    "category": "Cloud Platforms - AWS & Azure",
-    "icon": "fas fa-cloud",
-    "skills": [
-      "AWS S3",
-      "Glue",
-      "SageMaker",
-      "EMR",
-      "Azure Data Factory",
-      "Blob Storage",
-      "Snowflake"
-    ]
-  },
-  {
-    "category": "DevOps & CI/CD",
-    "icon": "fas fa-infinity",
-    "skills": [
-      "Docker",
-      "Kubernetes",
-      "Terraform",
-      "GitHub Actions",
-      "Jenkins",
-      "Cloud Build",
-      "UNIX/Linux Scripting"
-    ]
-  },
-  {
-    "category": "Databases",
-    "icon": "fas fa-server",
-    "skills": [
-      "PostgreSQL",
-      "MongoDB",
-      "Cassandra",
-      "SQL Server",
+      "ETL Pipelines",
+      "Data Warehousing",
+      "Snowflake",
       "BigQuery"
     ]
   },
   {
-    "category": "Conversational AI",
-    "icon": "fas fa-comments",
+    "category": "ML & NLP",
+    "icon": "fas fa-chart-line",
     "skills": [
-      "Google Dialogflow",
-      "Chatbot Development",
-      "Intent Training",
-      "Multilingual NLP"
+      "TensorFlow",
+      "PyTorch",
+      "Scikit-learn",
+      "spaCy",
+      "NLTK",
+      "Document Parsing",
+      "Text Classification"
     ]
   },
   {
-    "category": "Visualization & Reporting",
-    "icon": "fas fa-chart-bar",
+    "category": "Cloud & DevOps",
+    "icon": "fas fa-cloud",
     "skills": [
-      "Tableau",
-      "Power BI",
-      "Looker Studio",
-      "Dashboard Design"
-    ]
-  },
-  {
-    "category": "Security & Compliance",
-    "icon": "fas fa-shield-alt",
-    "skills": [
-      "Authentication",
-      "Authorization",
-      "Data Governance",
-      "PII/PHI/HIPAA Awareness"
-    ]
-  },
-  {
-    "category": "Methodologies & Tools",
-    "icon": "fas fa-tasks",
-    "skills": [
-      "Agile",
-      "Scrum",
-      "Jira",
-      "RESTful API Development",
-      "A/B Testing",
-      "Statistical Analysis"
+      "AWS",
+      "GCP",
+      "Azure",
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "Terraform"
     ]
   }
 ]

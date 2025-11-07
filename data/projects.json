@@ -1,79 +1,58 @@
 [
   {
-    "title": "Natural Language to SQL Agent using LLMs",
-    "description": "Built a Prompt-to-SQL agent using LLaMA 3.2, LangChain, and RAG architecture to convert business queries into BigQuery SQL statements. Integrated FAISS vector search for context-aware retrieval, enabling self-serve analytics for non-technical users as part of a Master's research initiative.",
+    "title": "Enterprise RAG System",
+    "description": "Built a production-ready RAG pipeline using LangChain and vector databases for intelligent document retrieval and question answering, processing 200K+ monthly queries.",
     "technologies": [
-      "LLaMA 3.2",
       "LangChain",
-      "RAG",
-      "FAISS",
-      "BigQuery",
-      "Vertex AI",
-      "PromptLayer"
+      "GPT-4",
+      "Pinecone",
+      "Python",
+      "FastAPI"
     ],
-    "icon": "fas fa-database",
-    "github": "https://github.com/ramugantala98/multimodal-live-rag-voice"
+    "icon": "fas fa-brain",
+    "github": "",
+    "demo": ""
   },
   {
-    "title": "Agentic RAG with CrewAI",
-    "description": "Comprehensive project exploring agentic design patterns with CrewAI framework. Implements multi-agent systems for retrieval-augmented generation, demonstrating advanced AI orchestration and collaborative agent workflows.",
+    "title": "AI Agent Framework",
+    "description": "Developed multi-agent system using ReAct and CrewAI for automated document processing and email interpretation with human-in-the-loop validation.",
     "technologies": [
-      "Python",
+      "ReAct",
       "CrewAI",
-      "RAG",
-      "LangChain",
-      "Vector Databases"
-    ],
-    "icon": "fas fa-users-cog",
-    "github": "https://github.com/ramugantala98/agentic-rag-with-crewai"
-  },
-  {
-    "title": "Multi-Agentic RAG System",
-    "description": "Learning project built with modern AI technologies exploring multi-agent retrieval systems. Implements coordinated agent workflows for complex information retrieval and processing tasks.",
-    "technologies": [
+      "LLMs",
       "Python",
-      "RAG Pipelines",
-      "Multi-Agent Systems",
-      "LLMs"
+      "Redis"
     ],
-    "icon": "fas fa-project-diagram",
-    "github": "https://github.com/ramugantala98/multi-agentic-rag"
+    "icon": "fas fa-robot",
+    "github": "",
+    "demo": ""
   },
   {
-    "title": "Customer Churn Prediction using Machine Learning",
-    "description": "Constructed a binary classification model using Python, scikit-learn, and Pandas on telecom churn datasets, achieving a 76% F1-score across 10K+ customer records. Deployed on Vertex AI and integrated with Cloud Functions for real-time churn scoring.",
+    "title": "Real-time Data Pipeline",
+    "description": "Designed and deployed scalable ETL pipeline processing terabytes of data daily with 99.9% reliability and 30% improvement in processing accuracy.",
     "technologies": [
+      "Apache Spark",
+      "Kafka",
+      "Airflow",
+      "AWS",
+      "Python"
+    ],
+    "icon": "fas fa-stream",
+    "github": "",
+    "demo": ""
+  },
+  {
+    "title": "NLP Document Parser",
+    "description": "Created intelligent document parsing system using advanced NLP techniques to automate extraction and classification of unstructured data.",
+    "technologies": [
+      "spaCy",
+      "PyTorch",
+      "Hugging Face",
       "Python",
-      "scikit-learn",
-      "Pandas",
-      "Vertex AI",
-      "Cloud Functions",
-      "BigQuery"
+      "Docker"
     ],
-    "icon": "fas fa-chart-line"
-  },
-  {
-    "title": "Sales Forecasting on GCP using Time Series",
-    "description": "Programmed an end-to-end forecasting pipeline using BigQuery, Dataflow, and BigQuery ML, processing 5M+ records across 1,200+ SKUs to generate accurate sales projections for business planning.",
-    "technologies": [
-      "BigQuery",
-      "BigQuery ML",
-      "Dataflow",
-      "Prophet",
-      "Time Series Analysis"
-    ],
-    "icon": "fas fa-chart-area"
-  },
-  {
-    "title": "Multimodal Live RAG Voice",
-    "description": "Practice repository for exploring advanced features in multimodal AI, combining voice, text, and visual inputs for enhanced RAG systems. Demonstrates cutting-edge capabilities in multi-modal AI applications.",
-    "technologies": [
-      "Multimodal AI",
-      "RAG",
-      "Voice Processing",
-      "LLMs"
-    ],
-    "icon": "fas fa-microphone",
-    "github": "https://github.com/ramugantala98/multimodal-live-rag-voice"
+    "icon": "fas fa-file-alt",
+    "github": "",
+    "demo": ""
   }
 ]

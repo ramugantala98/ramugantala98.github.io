@@ -55,6 +55,101 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 });
 
 // ==========================================================================
+// Load Profile Data
+// ==========================================================================
+async function loadProfile() {
+    try {
+        const response = await fetch('data/profile.json');
+        const data = await response.json();
+
+        // Update name in multiple places
+        const name = data.profile.name;
+        const title = data.profile.title;
+        const bio = data.profile.bio;
+
+        // Update navigation brand
+        const navBrandName = document.getElementById('navBrandName');
+        if (navBrandName) navBrandName.textContent = name;
+
+        // Update hero section
+        const heroName = document.getElementById('heroName');
+        if (heroName) heroName.textContent = name;
+
+        const heroTitle = document.getElementById('heroTitle');
+        if (heroTitle) heroTitle.textContent = title;
+
+        const heroBio = document.getElementById('heroBio');
+        if (heroBio) heroBio.textContent = bio;
+
+        // Update contact information
+        const email = data.contact.email;
+        const phone = data.contact.phone;
+        const location = data.contact.location;
+        const githubUsername = data.contact.github;
+        const linkedinUrl = data.contact.linkedin;
+
+        // Build URLs
+        const emailUrl = `mailto:${email}`;
+        const phoneUrl = `tel:${phone}`;
+        const githubUrl = `https://github.com/${githubUsername}`;
+
+        // Update hero social links
+        const heroGithub = document.getElementById('heroGithub');
+        if (heroGithub) heroGithub.href = githubUrl;
+
+        const heroLinkedIn = document.getElementById('heroLinkedIn');
+        if (heroLinkedIn) heroLinkedIn.href = linkedinUrl;
+
+        const heroEmail = document.getElementById('heroEmail');
+        if (heroEmail) heroEmail.href = emailUrl;
+
+        // Update contact section
+        const contactEmail = document.getElementById('contactEmail');
+        if (contactEmail) {
+            contactEmail.href = emailUrl;
+            contactEmail.textContent = email;
+        }
+
+        const contactPhone = document.getElementById('contactPhone');
+        if (contactPhone) {
+            contactPhone.href = phoneUrl;
+            contactPhone.textContent = phone;
+        }
+
+        const contactLocation = document.getElementById('contactLocation');
+        if (contactLocation) contactLocation.textContent = location;
+
+        const contactLinkedIn = document.getElementById('contactLinkedIn');
+        if (contactLinkedIn) {
+            contactLinkedIn.href = linkedinUrl;
+            contactLinkedIn.textContent = linkedinUrl.replace('https://linkedin.com/', '');
+        }
+
+        const contactGithub = document.getElementById('contactGithub');
+        if (contactGithub) {
+            contactGithub.href = githubUrl;
+            contactGithub.textContent = `@${githubUsername}`;
+        }
+
+        // Update footer
+        const footerName = document.getElementById('footerName');
+        if (footerName) footerName.textContent = name;
+
+        const footerYear = document.getElementById('footerYear');
+        if (footerYear) footerYear.textContent = new Date().getFullYear();
+
+        const footerGithub = document.getElementById('footerGithub');
+        if (footerGithub) footerGithub.href = githubUrl;
+
+        const footerLinkedIn = document.getElementById('footerLinkedIn');
+        if (footerLinkedIn) footerLinkedIn.href = linkedinUrl;
+
+    } catch (error) {
+        console.error('Error loading profile data:', error);
+    }
+}
+
+// ==========================================================================
 // Load Experience Data
 // ==========================================================================
 async function loadExperience() {
@@ -273,6 +368,7 @@ window.addEventListener('scroll', revealOnScroll);
 // Initialize Everything When DOM is Ready
 // ==========================================================================
 document.addEventListener('DOMContentLoaded', () => {
+    loadProfile();      // Load profile data first
     loadExperience();
     loadSkills();
     loadProjects();

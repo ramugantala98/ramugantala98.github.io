@@ -1,69 +1,27 @@
 [
   {
     "title": "AI/ML Engineer",
-    "company": "Tech Talent Connects (Uber)",
-    "period": "Aug 2025 - Present",
-    "location": "United States",
-    "description": "Leading AI/ML initiatives leveraging GenAI, Vertex AI, and custom ML pipelines to deliver production-grade NLP and conversational AI solutions handling 200K+ monthly interactions.",
+    "company": "Uber",
+    "period": "2020 - Present",
+    "description": "Building production-grade AI systems specializing in LLMs, RAG pipelines, and agentic AI workflows that transform enterprise operations.",
     "responsibilities": [
-      "Designed and deployed OCR-based label extraction models, improving data processing accuracy by 30%",
-      "Architect GenAI workflows using Vertex AI, Google Vision, and RAG models for automated document understanding",
-      "Developed NLP and conversational AI solutions using Dialogflow handling 200K+ monthly interactions",
-      "Built RESTful APIs with Flask reducing response latency by 40% for real-time agentic AI flows",
-      "Implemented evaluation pipelines to monitor model accuracy, recall, and compliance adherence",
-      "Applied clustering and NLP analysis to identify core themes, enhancing escalation logic by 25%",
-      "Configured real-time automation using Cloud Functions and prompt-engineered LLM flows",
-      "Integrated Google Cloud Natural Language API for sentiment analysis across multilingual datasets",
-      "Built executive dashboards with Looker Studio tracking model performance and engagement metrics",
-      "Set up proactive monitoring and alerting in GCP, reducing incident response times by 22%"
-    ]
-  },
-  {
-    "title": "Data Scientist",
-    "company": "Indium (PVR INOX)",
-    "period": "Dec 2021 - Jul 2023",
-    "location": "India",
-    "description": "Built forecasting pipelines with BigQuery ML and segmentation models, boosting campaign ROI by 1.4x across 300K monthly users.",
-    "responsibilities": [
-      "Developed forecasting pipelines in BigQuery ML and Prophet, trimming manual forecast cycles by 18 staff hours/week",
-      "Constructed audience segmentation models with scikit-learn analyzing 300K monthly users",
-      "Trained classification models using XGBoost and LightGBM, boosting campaign response rates by 1.4x",
-      "Executed A/B testing with SciPy and statsmodels, validating pricing rules on 20 theaters",
-      "Presented insights through Tableau and Power BI dashboards for 15 executives",
-      "Influenced investment decisions in two new regional markets through data-driven recommendations"
-    ]
-  },
-  {
-    "title": "Data Scientist",
-    "company": "Dataflix (HYUNDAI MOTOR COMPANY)",
-    "period": "Jul 2019 - Dec 2021",
-    "location": "India",
-    "description": "Analyzed 1.5TB of interaction logs and developed Dialogflow-based chatbots handling 200K+ conversations monthly for Hyundai's service portals.",
-    "responsibilities": [
-      "Analyzed 1.5TB of interaction logs in BigQuery, reducing analytical run time from 90 to 22 minutes",
-      "Developed Dialogflow-based chatbots handling 200K+ conversations monthly for 24/7 user engagement",
-      "Designed Flask-based retrieval APIs reducing customer response latency from 2.1 to 1.2 seconds",
-      "Implemented event-driven automations with Cloud Functions enabling real-time escalation workflows",
-      "Applied Google Natural Language API for sentiment scoring, improving first-contact resolution by 5,600+ cases/quarter",
-      "Clustered sentiment-tagged queries using K-Means, surfacing 5 major customer concern groups"
+      "Designed and deployed LLM-powered document parsing system processing 200K+ monthly interactions",
+      "Built RAG pipelines using LangChain and vector databases for intelligent information retrieval",
+      "Implemented AI agents with ReAct, CrewAI frameworks for automated decision-making",
+      "Improved data processing accuracy by 30% through advanced NLP workflows",
+      "Created feedback loops and human-in-the-loop pipelines for model monitoring"
     ]
   },
   {
     "title": "Data Engineer",
-    "company": "KPMG India",
-    "period": "Jul 2016 - Jun 2019",
-    "location": "India",
-    "description": "Analyzed 2.5M+ service desk tickets and constructed ETL workflows, increasing SLA compliance by 22% and reducing ETL errors by 30%.",
+    "company": "Previous Company",
+    "period": "2017 - 2020",
+    "description": "Developed scalable data pipelines and infrastructure for enterprise data systems.",
     "responsibilities": [
-      "Analyzed over 2.5M+ service desk tickets using Python and SQL, increasing SLA compliance by 22%",
-      "Constructed ETL workflows using Informatica and Control-M, reducing ETL errors by 30%",
-      "Created interactive Power BI dashboards to visualize issue trends and resolution times",
-      "Implemented classification models using BigQuery ML to detect anomalies in incident categories",
-      "Assisted with UAT and QA release automation by scripting Jenkins pipelines",
-      "Developed workflows in Databricks using PySpark and SQL with delta tables",
-      "Investigated call center performance trends, improving resource utilization by 18%",
-      "Designed workforce analytics models analyzing 1M+ call logs, improving service levels by 12%",
-      "Streamlined report generation using VBA macros and Unix-based job monitors, reducing delays by 40%"
+      "Built ETL pipelines processing terabytes of data daily",
+      "Designed data warehouse architecture and optimization strategies",
+      "Collaborated with data science teams to productionize ML models",
+      "Implemented data quality monitoring and validation frameworks"
     ]
   }
 ]
